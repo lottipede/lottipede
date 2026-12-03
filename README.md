@@ -1,5 +1,4 @@
-[color my tree](https://colormytree.me/2026/01M8YTAEJCAHJSHYV4KK0VVMJD)<br>
-no ai
+
 
 <div align="center">
 
