@@ -6,8 +6,8 @@
 <details>
   <summary>about me</summary><br>
   
-  hi my names koma (✿◠ᴗ◠)<br>
-  i only use she/her pronouns<br>
-  im about to turn 16, -14 iwc<br>
+  hi im koma (u can also call me ko)<br>
+  i use she/her pronouns and im a girl<br>
+  im about to turn 16, i will block -14<br>
   so/sp san-mel intp 6w5
 </details>
