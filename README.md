@@ -9,5 +9,7 @@
   hi im koma (u can also call me ko)<br>
   i use she/her pronouns and im a girl<br>
   im about to turn 16, i will block -14<br>
-  so/sp san-mel intp 6w5
+  so/sp san-mel intp 6w5<br><br>
+  **dni** anyone who can't think critically<br>
+ nazis/zionists etc. i dont fuck w you
 </details>
