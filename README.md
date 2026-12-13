@@ -12,7 +12,3 @@
  nazis/zionists etc. i dont fuck w you<br>
  i dont like boundary breakers either
 </details>
-
-| friends ♡ ask to be added|
-| :--- |
-| [vadon](https://github.com/lalleshwariii) [evan](https://github.com/flubiosis) [tux](https://github.com/elisxne) [taro](https://github.com/lovelydrug) [kev](https://github.com/cozywarmth) [jas](https://github.com/piecrusts)<br>[bunny](https://github.com/BunnyCoded) [yori](https://github.com/mikukmi) [trapped](https://github.com/i-kittytrap)
